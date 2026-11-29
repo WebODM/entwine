@@ -63,6 +63,7 @@ jobs:
           -DCMAKE_INSTALL_PREFIX=${CONDA_PREFIX} \
           -D_SILENCE_TR1_NAMESPACE_DEPRECATION_WARNING=1 \
           -Dgtest_force_shared_crt=ON \
+          -DWITH_ZSTD=OFF \
           ..
 
     - name: Compile
